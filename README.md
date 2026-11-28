@@ -1,3 +1,10 @@
+<!-- PAI-SG-LINKS:BEGIN -->
+## Project Links
+
+- [Project Portal](https://statera-workshop.github.io/#repo-ssl_wave1_fl36)
+- [Statera Workshop Portal](https://statera-workshop.github.io/)
+<!-- PAI-SG-LINKS:END -->
+
 # SSL_Wave1_FL36
 
 **Self-supervised pre-training of ResNet-18 on FashionLetters36 - PAI-SG SSL Wave 1**
